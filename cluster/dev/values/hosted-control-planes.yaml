@@ -6,9 +6,9 @@ cluster:
     ingress: 172.16.141.2
 
 release:
-  name: '4.20.24'
+  name: '4.20.42'
   channel: stable-4.20
-  image: quay.io/openshift-release-dev/ocp-release:4.20.24-multi
+  image: quay.io/openshift-release-dev/ocp-release:4.20.42-multi
 
 patch:
   resources:
@@ -18,7 +18,7 @@ patch:
 
 nodePool:
   - name: dev-workers
-    replicas: 5
+    replicas: 3
   - name: dev-storage
     replicas: 3
     nodeLabels:

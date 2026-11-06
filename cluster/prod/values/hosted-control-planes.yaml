@@ -18,7 +18,7 @@ patch:
 
 nodePool:
   - name: prod-workers
-    replicas: 7
+    replicas: 3
 
 clusterSet:
   enabled: true
