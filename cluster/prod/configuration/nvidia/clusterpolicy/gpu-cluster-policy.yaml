@@ -12,7 +12,7 @@ spec:
   dcgmExporter:
     config:
       name: ""
-    enabled: true
+    enabled: false
     serviceMonitor:
       enabled: true
   devicePlugin:
@@ -35,9 +35,9 @@ spec:
   gfd:
     enabled: true
   mig:
-    strategy: mixed
+    strategy: single
   migManager:
-    enabled: true
+    enabled: false
   nodeStatusExporter:
     enabled: true
   operator:
@@ -48,14 +48,14 @@ spec:
   sandboxDevicePlugin:
     enabled: true
   sandboxWorkloads:
-    defaultWorkload: vm-passthrough
+    defaultWorkload: container
     enabled: true
     mode: kubevirt
   toolkit:
     enabled: true
   vfioManager:
-    enabled: true
-  vgpuDeviceManager:
     enabled: false
+  vgpuDeviceManager:
+    enabled: true
   vgpuManager:
     enabled: true
