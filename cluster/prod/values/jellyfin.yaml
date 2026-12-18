@@ -106,11 +106,11 @@ persistentVolumeClaims:
 
 resources:
   limits:
-    cpu: 3000m
+    cpu: 2000m
     memory: 12Gi
     nvidia.com/gpu: '1'
   requests:
-    cpu: 2000m
+    cpu: 1000m
     memory: 4Gi
     # nvidia.com/gpu: '1'
 
